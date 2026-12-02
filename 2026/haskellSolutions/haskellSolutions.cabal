@@ -12,3 +12,13 @@ executable day1
   import:        shared
   main-is:       Main.hs
   hs-source-dirs: Day1
+
+executable day2part1
+  import:        shared
+  main-is:       Part1.hs
+  hs-source-dirs: Day2
+
+executable day2part2
+  import:        shared
+  main-is:       Part2.hs
+  hs-source-dirs: Day2
